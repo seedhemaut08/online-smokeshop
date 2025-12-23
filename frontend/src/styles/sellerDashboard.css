@@ -1,0 +1,33 @@
+/* ===== FULL SCREEN HERO ===== */
+.seller-hero-full {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.seller-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 image poori screen me */
+}
+
+/* TEXT OVER IMAGE */
+.seller-hero-content {
+  position: absolute;
+  top: 35%;
+  left: 6%;
+  color: white;
+  max-width: 600px;
+}
+
+.seller-hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.seller-hero-content p {
+  font-size: 18px;
+  opacity: 0.9;
+}
